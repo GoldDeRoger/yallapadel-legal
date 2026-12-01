@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>سياسة الخصوصية وشروط الاستخدام — YallaPadel | Privacy Policy — YallaPadel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080A0C;
+      --surface: #12161D;
+      --surface-alt: #181D27;
+      --border: rgba(255, 255, 255, 0.09);
+      --lime: #D4FF00;
+      --gold: #F5B800;
+      --danger: #EF4444;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top right, rgba(212, 255, 0, 0.08), transparent 45%), var(--bg);
+      color: var(--text);
+      font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+      line-height: 1.8;
+      min-height: 100vh;
+      padding: 24px 16px 64px;
+    }
+    body.en { font-family: 'Inter', 'Cairo', system-ui, sans-serif; }
+    .container { max-width: 820px; margin: 0 auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 20px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo {
+      width: 46px; height: 46px; border-radius: 14px;
+      background: rgba(212, 255, 0, 0.14);
+      border: 1.5px solid var(--lime);
+      display: grid; place-items: center;
+      font-weight: 800; color: var(--lime); font-size: 20px;
+    }
+    h1 { font-size: 20px; font-weight: 800; color: #fff; }
+    .subtitle { font-size: 13px; color: var(--muted); }
+    .lang-toggle {
+      display: inline-flex; gap: 6px; padding: 4px;
+      background: var(--surface-alt); border: 1px solid var(--border);
+      border-radius: 999px;
+    }
+    .lang-btn {
+      border: 0; cursor: pointer; padding: 7px 14px; border-radius: 999px;
+      background: transparent; color: var(--muted);
+      font-family: inherit; font-weight: 700; font-size: 13px;
+      transition: all 0.18s ease;
+    }
+    .lang-btn.active { background: var(--lime); color: #080A0C; }
+    .banner {
+      background: rgba(212, 255, 0, 0.08);
+      border: 1px solid rgba(212, 255, 0, 0.32);
+      border-radius: 16px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      font-size: 17px; font-weight: 800; color: var(--lime);
+      margin-bottom: 10px;
+    }
+    .card p, .card li { color: var(--muted); font-size: 14.5px; }
+    .card ul { padding-inline-start: 20px; margin-top: 8px; }
+    .card li { margin-bottom: 6px; }
+    .delete-box {
+      background: rgba(239, 68, 68, 0.08);
+      border: 1px solid rgba(239, 68, 68, 0.36);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+    .delete-box h2 { color: #F87171; font-size: 17px; margin-bottom: 8px; }
+    .delete-box p { color: #E2E8F0; font-size: 14px; }
+    footer {
+      text-align: center; color: var(--muted); font-size: 13px;
+      margin-top: 28px; padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--lime); text-decoration: none; font-weight: 700; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">Y</div>
+        <div>
+          <h1 id="page-title">YallaPadel — سياسة الخصوصية والشروط</h1>
+          <div class="subtitle" id="page-sub">YallaPadel Mobile App • آخر تحديث: 2026</div>
+        </div>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language Switcher">
+        <button class="lang-btn active" id="btn-ar" onclick="setLang('ar')">العربية</button>
+        <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- النسخة العربية -->
+    <main id="content-ar">
+      <div class="banner">
+        خصوصيتك وأمان بياناتك أولوية قصوى في تطبيق <strong>YallaPadel</strong>. تُشفّر جميع البيانات وتُحفظ بأمان عبر خوادم Supabase مع حقك الكامل في حذف حسابك في أي وقت.
+      </div>
+
+      <section class="card">
+        <h2>1. البيانات التي نجمعها</h2>
+        <p>يجمع التطبيق الحد الأدنى الضروري من البيانات لتقديم خدمات حجز ملاعب البادل والمباريات المصنّفة:</p>
+        <ul>
+          <li><strong>بيانات الحساب:</strong> الاسم الكامل، البريد الإلكتروني أو رقم الهاتف العراقي، المحافظة، وصورة الملف الشخصي (اختيارياً).</li>
+          <li><strong>بيانات النشاط الرياضي:</strong> مستوى اللعب، نقاط التصنيف، سجل المباريات، ونسبة الالتزام.</li>
+          <li><strong>الحجوزات والمحفظة:</strong> تفاصيل حجوزات الملاعب، حركات المحفظة، وإيصالات الشحن المرفوعة اختيارياً.</li>
+          <li><strong>إشعارات الجهاز:</strong> رمز إشعارات Expo Push Token (فقط بعد موافقتك على إذن الإشعارات) لإرسال تنبيهات الحجوزات والمباريات.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. كيف نستخدم بياناتك ونحميها</h2>
+        <ul>
+          <li>تُستخدم بياناتك حصراً لإدارة الحجوزات، تنظيم المباريات، احتساب التصنيف، والتواصل بخصوص الحجوزات.</li>
+          <li>لا نبيع أو نؤجر أو نشارك بياناتك الشخصية مع أي شركات إعلانية أو أطراف ثالثة لأغراض تسويقية.</li>
+          <li>تُخزّن جميع البيانات على خوادم <strong>Supabase</strong> بتشفير اتصال (SSL/TLS) وتشفير قواعد البيانات مع سياسات عزل الصفوف الصارمة (Row Level Security).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. شروط الاستخدام</h2>
+        <ul>
+          <li>يلتزم اللاعب بالحضور في مواعيد الحجوزات المؤكدة واحترام قواعد الملاعب المشاركة.</li>
+          <li>المباريات المصنّفة تتطلب حجز ملعب فعلي مؤكد وموافقة الخصم على النتيجة، ويحق للإدارة إلغاء نقاط أي مباراة يثبت فيها التلاعب.</li>
+          <li>يُحظر إساءة استخدام الدردشة أو السوق أو نشر محتوى مخالف، وقد يؤدي ذلك لإيقاف الحساب.</li>
+        </ul>
+      </section>
+
+      <section class="delete-box" id="delete-account">
+        <h2>4. حذف الحساب والبيانات نهائياً (Account Deletion)</h2>
+        <p>
+          يمكنك حذف حسابك وبياناتك الشخصية نهائياً في أي وقت مباشرة من داخل التطبيق عبر الخطوات التالية:<br />
+          <strong>حسابي ← الإعدادات (⚙️) ← حذف حسابي نهائياً ← تأكيد الحذف بكتابة كلمة «حذف».</strong><br /><br />
+          عند التأكيد يتم فوراً مسح اسمك، بريدك الإلكتروني، رقم هاتفك، صورتك، معرّف اللاعب، ورمز الإشعارات، وإلغاء جميع جلسات الدخول بشكل نهائي. في حال عدم قدرتك على الدخول للتطبيق يمكنك طلب الحذف عبر البريد: <a href="mailto:ahmeddkhalidd01@gmail.com">ahmeddkhalidd01@gmail.com</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. التواصل معنا</h2>
+        <p>لأي استفسار بخصوص الخصوصية أو البيانات أو الدعم الفني، تواصل معنا عبر: <a href="mailto:ahmeddkhalidd01@gmail.com">ahmeddkhalidd01@gmail.com</a></p>
+      </section>
+    </main>
+
+    <!-- English Version -->
+    <main id="content-en" class="hidden">
+      <div class="banner">
+        Your privacy and data security are our top priority at <strong>YallaPadel</strong>. All user data is encrypted in transit and at rest via Supabase, and you retain full control to permanently delete your account at any time.
+      </div>
+
+      <section class="card">
+        <h2>1. Information We Collect</h2>
+        <p>We collect only the minimum data required to provide padel court booking, ranked matchmaking, and wallet services:</p>
+        <ul>
+          <li><strong>Account Information:</strong> Full name, email address or Iraqi phone number, city, and optional profile photo.</li>
+          <li><strong>Gameplay &amp; Ranking Data:</strong> Skill level, rating points, match history, and reliability score.</li>
+          <li><strong>Bookings &amp; Wallet:</strong> Court reservation records, wallet transactions, and optional uploaded transfer receipts.</li>
+          <li><strong>Device Push Token:</strong> Expo Push Token (only with your permission) to deliver booking, match, and SOS alerts.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. How We Use &amp; Protect Your Data</h2>
+        <ul>
+          <li>Your data is used strictly to manage court bookings, organize matches, calculate rankings, and send service notifications.</li>
+          <li>We never sell, rent, or share your personal information with third-party advertisers or data brokers.</li>
+          <li>All data is hosted on <strong>Supabase</strong> with HTTPS/TLS encryption and strict Row Level Security (RLS) access controls.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Terms of Service</h2>
+        <ul>
+          <li>Players agree to honor confirmed court bookings and follow partner club policies.</li>
+          <li>Ranked matches require a confirmed in-app court booking and opponent score verification; administrators may revoke points for fraudulent matches.</li>
+          <li>Abuse in match chats, marketplace listings, or false reporting may result in account suspension.</li>
+        </ul>
+      </section>
+
+      <section class="delete-box" id="delete-account-en">
+        <h2>4. Permanent Account &amp; Data Deletion</h2>
+        <p>
+          You may permanently delete your account and personal data at any time directly inside the YallaPadel app:<br />
+          <strong>Profile &rarr; Settings (⚙️) &rarr; Delete My Account Permanently &rarr; Confirm deletion.</strong><br /><br />
+          Upon confirmation, your name, email, phone number, avatar, player code, push token, and active login sessions are immediately erased. If you cannot access the app, you may request deletion by emailing <a href="mailto:ahmeddkhalidd01@gmail.com">ahmeddkhalidd01@gmail.com</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Contact Us</h2>
+        <p>For privacy inquiries, data deletion assistance, or support, contact us at: <a href="mailto:ahmeddkhalidd01@gmail.com">ahmeddkhalidd01@gmail.com</a></p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 YallaPadel. All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.documentElement.lang = lang;
+      document.documentElement.dir = isEn ? 'ltr' : 'rtl';
+      document.body.classList.toggle('en', isEn);
+      document.getElementById('content-ar').classList.toggle('hidden', isEn);
+      document.getElementById('content-en').classList.toggle('hidden', !isEn);
+      document.getElementById('btn-ar').classList.toggle('active', !isEn);
+      document.getElementById('btn-en').classList.toggle('active', isEn);
+      document.getElementById('page-title').textContent = isEn
+        ? 'YallaPadel — Privacy Policy & Terms'
+        : 'YallaPadel — سياسة الخصوصية والشروط';
+      document.getElementById('page-sub').textContent = isEn
+        ? 'YallaPadel Mobile App • Last Updated: 2026'
+        : 'تطبيق YallaPadel • آخر تحديث: 2026';
+    }
+  </script>
+</body>
+</html>
